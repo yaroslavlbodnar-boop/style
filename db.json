@@ -1,1 +1,48 @@
-
+{
+  "users":[
+    {
+      "id":1,
+      "name":"Eva",
+       "age":67,
+      "photo":https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYRseWrmsDQAHM6xVuATaGsJSRiyXUY_lhQS6kErugiA&s=10,
+      "balance":1000,
+       "address":"st.VillyPumpkin",27",
+      "email":"evakoroleva228@gmail.com",
+      "password":"6722833533714885242"
+    }
+        {
+      "id":2,
+      "name":"Rostik",
+       "age":48,
+      "photo":https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYRseWrmsDQAHM6xVuATaGsJSRiyXUY_lhQS6kErugiA&s=10,
+      "balance":2000,
+       "address":"st.VillyPumpkin",47",
+      "email":"rostik_korol228@gmail.com",
+      "password":"228822337733"
+    }
+  ]
+  "products":[
+  {
+    "id":101,
+    "name":"lays",
+    "photo":https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDP4V4rIr8CQuJchMeBGievhlvxB7LZuNVvDwDD7BNfg&s=10,
+    "price":"1$",
+    "discription":"Different tastes:
+    cheese,beacon,onion"  
+  }
+    {
+    "id":102,
+    "name":"Sprite",
+    "photo":https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgxlWW8BwhSq9InSLJc26cohJRYwgvYtOnlqdIyqfV9g&s=10,
+    "price":"1,2$",
+    "discription":"Sprite: zero sugar,regular taste;"  
+  }  
+     {
+    "id":103,
+    "name":"Pepsi",
+    "photo":https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4SLFTvNsLHJIlD0seHAMwf7tywkuGt15PQi-UU3iYug&s=10,
+    "price":"1,1$",
+    "discription":"Pepsi: zero sugar,regular taste,cherry,tropical;"  
+  }
+  ]
+}
